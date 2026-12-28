@@ -1,4 +1,4 @@
- const CACHE_NAME = "neon-bounce-taliqtech-v9";
+ const CACHE_NAME = "bounce-neon-taliqtech-v9";
 const ASSETS = [
   "./",
   "./index.html",
